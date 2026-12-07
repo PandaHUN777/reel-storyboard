@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reel-storyboard"
+version = "0.1.0"
+description = "Storyboard rules for short-form video: voiceover vs on-screen text, pause map, overlap check"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "Naman Kumar Chotia", email = "namankumarchotia@gmail.com"}]
+keywords = ["reel storyboard", "instagram reels", "short-form video",
+            "voiceover captions", "on-screen text", "storyboard checker",
+            "video scripting", "reel script", "tiktok video",
+            "youtube shorts", "video planning", "caption overlap",
+            "voiceover script", "reel planning", "short video"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/namankumarchotia-jpg/reel-storyboard"
+Repository = "https://github.com/namankumarchotia-jpg/reel-storyboard"
+Issues = "https://github.com/namankumarchotia-jpg/reel-storyboard/issues"
+
+[project.scripts]
+reel-storyboard = "reel_storyboard.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
